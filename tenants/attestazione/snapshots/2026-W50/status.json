@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "data": {
+    "worker": "ok",
+    "archive": "ok",
+    "signer": "ok",
+    "anchor": "ok",
+    "checked_at": "2026-12-07T06:22:14.595Z"
+  },
+  "url": "https://imgauth.spaziogenesi.org/api/status"
+}

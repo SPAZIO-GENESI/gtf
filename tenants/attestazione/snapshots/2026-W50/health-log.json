@@ -1,0 +1,342 @@
+{
+  "2026-12-07": {
+    "ok": true,
+    "data": {
+      "day": "2026-12-07",
+      "count": 3,
+      "events": [
+        {
+          "ts": 1796622362569,
+          "iso": "2026-12-07T05:46:02.569Z",
+          "status": "error",
+          "latency": 8000,
+          "check": "signer",
+          "cause": "timeout",
+          "detail": null
+        },
+        {
+          "ts": 1796623394544,
+          "iso": "2026-12-07T06:03:14.544Z",
+          "status": "ok",
+          "latency": 1250,
+          "check": "signer",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796624535447,
+          "iso": "2026-12-07T06:22:15.447Z",
+          "status": "ok",
+          "latency": 1527,
+          "check": "signer",
+          "cause": "slow",
+          "detail": null
+        }
+      ]
+    },
+    "url": "https://imgauth.spaziogenesi.org/api/health-log?day=2026-12-07"
+  },
+  "2026-12-06": {
+    "ok": true,
+    "data": {
+      "day": "2026-12-06",
+      "count": 3,
+      "events": [
+        {
+          "ts": 1796551254031,
+          "iso": "2026-12-06T10:00:54.031Z",
+          "status": "ok",
+          "latency": 1421,
+          "check": "signer",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796565671931,
+          "iso": "2026-12-06T14:01:11.931Z",
+          "status": "ok",
+          "latency": 309,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796574654489,
+          "iso": "2026-12-06T16:30:54.489Z",
+          "status": "ok",
+          "latency": 3113,
+          "check": "signer",
+          "cause": "slow",
+          "detail": null
+        }
+      ]
+    },
+    "url": "https://imgauth.spaziogenesi.org/api/health-log?day=2026-12-06"
+  },
+  "2026-12-05": {
+    "ok": true,
+    "data": {
+      "day": "2026-12-05",
+      "count": 5,
+      "events": [
+        {
+          "ts": 1796426158634,
+          "iso": "2026-12-04T23:15:58.634Z",
+          "status": "ok",
+          "latency": 547,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796448635143,
+          "iso": "2026-12-05T05:30:35.143Z",
+          "status": "degraded",
+          "latency": 6779,
+          "check": "signer",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796449565252,
+          "iso": "2026-12-05T05:46:05.252Z",
+          "status": "ok",
+          "latency": 1208,
+          "check": "signer",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796495454100,
+          "iso": "2026-12-05T18:30:54.100Z",
+          "status": "ok",
+          "latency": 443,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796504483506,
+          "iso": "2026-12-05T21:01:23.506Z",
+          "status": "ok",
+          "latency": 332,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        }
+      ]
+    },
+    "url": "https://imgauth.spaziogenesi.org/api/health-log?day=2026-12-05"
+  },
+  "2026-12-04": {
+    "ok": true,
+    "data": {
+      "day": "2026-12-04",
+      "count": 2,
+      "events": [
+        {
+          "ts": 1796419851873,
+          "iso": "2026-12-04T21:30:51.873Z",
+          "status": "ok",
+          "latency": 304,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796423448546,
+          "iso": "2026-12-04T22:30:48.546Z",
+          "status": "ok",
+          "latency": 346,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        }
+      ]
+    },
+    "url": "https://imgauth.spaziogenesi.org/api/health-log?day=2026-12-04"
+  },
+  "2026-12-03": {
+    "ok": true,
+    "data": {
+      "day": "2026-12-03",
+      "count": 8,
+      "events": [
+        {
+          "ts": 1796263625846,
+          "iso": "2026-12-03T02:07:05.846Z",
+          "status": "ok",
+          "latency": 448,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796275419432,
+          "iso": "2026-12-03T05:23:39.432Z",
+          "status": "ok",
+          "latency": 4570,
+          "check": "signer",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796292099698,
+          "iso": "2026-12-03T10:01:39.698Z",
+          "status": "ok",
+          "latency": 306,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796304613418,
+          "iso": "2026-12-03T13:30:13.418Z",
+          "status": "ok",
+          "latency": 461,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796317320503,
+          "iso": "2026-12-03T17:02:00.503Z",
+          "status": "ok",
+          "latency": 1379,
+          "check": "signer",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796319245257,
+          "iso": "2026-12-03T17:34:05.257Z",
+          "status": "ok",
+          "latency": 617,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796324412847,
+          "iso": "2026-12-03T19:00:12.847Z",
+          "status": "ok",
+          "latency": 584,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796328103635,
+          "iso": "2026-12-03T20:01:43.635Z",
+          "status": "degraded",
+          "latency": 1586,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        }
+      ]
+    },
+    "url": "https://imgauth.spaziogenesi.org/api/health-log?day=2026-12-03"
+  },
+  "2026-12-02": {
+    "ok": true,
+    "data": {
+      "day": "2026-12-02",
+      "count": 5,
+      "events": [
+        {
+          "ts": 1796189839689,
+          "iso": "2026-12-02T05:37:19.689Z",
+          "status": "ok",
+          "latency": 1399,
+          "check": "signer",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796224818043,
+          "iso": "2026-12-02T15:20:18.043Z",
+          "status": "ok",
+          "latency": 409,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796238281192,
+          "iso": "2026-12-02T19:04:41.192Z",
+          "status": "ok",
+          "latency": 1875,
+          "check": "signer",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796241723740,
+          "iso": "2026-12-02T20:02:03.740Z",
+          "status": "ok",
+          "latency": 306,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796250793764,
+          "iso": "2026-12-02T22:33:13.764Z",
+          "status": "ok",
+          "latency": 343,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        }
+      ]
+    },
+    "url": "https://imgauth.spaziogenesi.org/api/health-log?day=2026-12-02"
+  },
+  "2026-12-01": {
+    "ok": true,
+    "data": {
+      "day": "2026-12-01",
+      "count": 4,
+      "events": [
+        {
+          "ts": 1796081417278,
+          "iso": "2026-11-30T23:30:17.278Z",
+          "status": "ok",
+          "latency": 384,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796148124266,
+          "iso": "2026-12-01T18:02:04.266Z",
+          "status": "ok",
+          "latency": 433,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796148124685,
+          "iso": "2026-12-01T18:02:04.685Z",
+          "status": "ok",
+          "latency": 1200,
+          "check": "signer",
+          "cause": "slow",
+          "detail": null
+        },
+        {
+          "ts": 1796160061735,
+          "iso": "2026-12-01T21:21:01.735Z",
+          "status": "ok",
+          "latency": 312,
+          "check": "archive",
+          "cause": "slow",
+          "detail": null
+        }
+      ]
+    },
+    "url": "https://imgauth.spaziogenesi.org/api/health-log?day=2026-12-01"
+  }
+}
